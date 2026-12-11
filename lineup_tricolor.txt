@@ -1,0 +1,104 @@
+# Формат: «# Группа» задаёт раздел, дальше каналы по одному в строке.
+# После «|» можно перечислить другие названия того же канала (через запятую).
+# Порядок строк = порядок в плейлисте. Каналы без бесплатного потока просто пропускаются.
+
+# Федеральные
+Первый канал | Channel One, 1 канал
+Россия 1 | Russia 1, Россия-1
+Матч ТВ | Match TV, Матч!
+НТВ | NTV
+Пятый канал | 5 канал, Channel 5
+Россия К | Культура, Russia K
+Россия 24 | Russia 24
+Карусель | Carousel
+ОТР | OTR
+ТВ Центр | ТВЦ, TV Centr
+РЕН ТВ | REN TV
+Спас | Spas
+СТС | STS
+Домашний | Domashny
+ТВ-3 | TV3, ТВ3
+Пятница | Friday, Пятница!
+Звезда | Zvezda
+Мир | Mir
+ТНТ | TNT
+Муз-ТВ | Muz TV
+Суббота | Subbota
+Че | Che
+
+# Новости
+Россия 24 | Russia 24
+РБК | RBC
+Известия | Izvestia
+Москва 24 | Moskva 24
+Мир 24 | Mir 24
+Euronews | Евроньюс
+RT | РТ
+
+# Кино и сериалы
+Дом кино | Dom Kino
+Иллюзион | Illusion
+Кинохит | Kinohit
+Кинокомедия | Kinokomediya
+Кинопремьера | Kinopremiera
+Мужское кино | Muzhskoe Kino
+Русский роман | Russkiy Roman
+Русский детектив | Russkiy Detektiv
+Родное кино | Rodnoe Kino
+Наше кино | Nashe Kino
+Звезда Плюс | Zvezda Plus
+Победа | Pobeda
+Кино ТВ | Kino TV
+Телекафе | Telecafe
+Ностальгия | Nostalgia
+Мосфильм
+
+# Познавательные
+Discovery Channel | Дискавери
+National Geographic | Нэшнл Географик
+Animal Planet
+History | История
+Наука
+Моя планета | Moya Planeta
+Живая планета | Zhivaya Planeta
+Загородный | Zagorodny
+Охота и рыбалка | Okhota i Rybalka
+Телепутешествия | Teleputeshestviya
+Домашние животные
+Рен ТВ Новый Свет
+
+# Детские
+Карусель | Carousel
+Мульт | Mult
+Disney | Дисней
+Nickelodeon | Никелодеон
+Cartoon Network
+Мультимузыка | Multimuzyka
+Детский мир | Detskiy Mir
+Союзмультфильм | Soyuzmultfilm
+Малыш | Malysh
+Бибигон | Bibigon
+2x2
+
+# Спорт
+Матч ТВ | Match TV
+Матч! Премьер | Match Premier
+Матч! Игра | Match Igra
+Матч! Арена | Match Arena
+Матч! Футбол
+Eurosport 1 | Евроспорт
+КХЛ | KHL
+Боец | Boets
+Бойцовский клуб | Boytsovskiy Klub
+Моторспорт ТВ | Motorsport TV
+
+# Музыка
+Муз-ТВ | Muz TV
+MTV Russia | МТВ
+РУ ТВ | Ru TV
+Europa Plus TV | Европа Плюс ТВ
+Music Box | Мьюзик Бокс
+Шансон ТВ | Shanson TV
+Bridge TV | Бридж ТВ
+О2 ТВ | O2 TV
+Ля-минор | Lya Minor
