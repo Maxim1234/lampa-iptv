@@ -1,0 +1,326 @@
+{
+"https://cdn.ntv.ru/ntv-spb/index.m3u8": {
+"fails": 1,
+"ok": false
+},
+"https://bl.rutube.ru/livestream/c37cd74192c6bc3d6cd6077c0c4fd686/index.m3u8?e=2077050299&s=HSWg81JrQ3OqmwuWkEIDAQ&scheme=https": {
+"fails": 1,
+"ok": false
+},
+"https://bl.rutube.ru/livestream/b1eb8e90d7e636677b3eb73b4fcbb717/index.m3u8?e=2069285076&s=d-E-bxKy2v3EEJ94RQX9CA&scheme=https": {
+"fails": 1,
+"ok": false
+},
+"https://stream.smotrim.ru/hls2/russia1_plus2/playlist_5.m3u8": {
+"fails": 0,
+"ok": true
+},
+"https://stream.smotrim.ru/hls2/russia1_plus1/playlist_5.m3u8": {
+"fails": 0,
+"ok": true
+},
+"https://stream.smotrim.ru/hls2/russia1_plus3/playlist_5.m3u8": {
+"fails": 0,
+"ok": true
+},
+"https://edge1.1internet.tv/dash-live2/streams/1tv-dvr/1tvdash.mpd": {
+"fails": 1,
+"ok": false
+},
+"https://stream.smotrim.ru/hls2/russia1_plus4/playlist_5.m3u8": {
+"fails": 0,
+"ok": true
+},
+"https://bl.rutube.ru/livestream/392b4686b770bae2da6bf5ac4574add5/index.m3u8?e=2068731801&s=tenr-yHXUv1wibfka78s2A&scheme=https": {
+"fails": 1,
+"ok": false
+},
+"https://stream.smotrim.ru/hls2/moscow_24/playlist_3.m3u8": {
+"fails": 0,
+"ok": true
+},
+"https://wisewatchoott.wiseplayout.com/RT/master.m3u8": {
+"fails": 0,
+"ok": true
+},
+"https://cdn-dvr.ntv.ru/ntv0_hd/index.m3u8": {
+"fails": 1,
+"ok": false
+},
+"https://stream.smotrim.ru/hls2/givc9/playlist_4.m3u8": {
+"fails": 0,
+"ok": true
+},
+"https://stream.smotrim.ru/hls2/russia1_plus5/playlist_5.m3u8": {
+"fails": 0,
+"ok": true
+},
+"https://fs.uplink.kz/dom_kino/mono.m3u8?token=onlinetv": {
+"fails": 1,
+"ok": false
+},
+"https://fs.uplink.kz/mir/mono.m3u8?token=onlinetv": {
+"fails": 1,
+"ok": false
+},
+"https://fs.uplink.kz/kinopremiera_hd/mono.m3u8?token=onlinetv": {
+"fails": 1,
+"ok": false
+},
+"https://fs.uplink.kz/europa_plus/mono.m3u8?token=onlinetv": {
+"fails": 1,
+"ok": false
+},
+"https://fs.uplink.kz/domashniy/mono.m3u8?token=onlinetv": {
+"fails": 1,
+"ok": false
+},
+"https://fs.uplink.kz/kinohit/mono.m3u8?token=onlinetv": {
+"fails": 1,
+"ok": false
+},
+"https://stream.smotrim.ru/hls2/russia1_plus6/playlist_5.m3u8": {
+"fails": 0,
+"ok": true
+},
+"https://fs.uplink.kz/istoriya/mono.m3u8?token=onlinetv": {
+"fails": 1,
+"ok": false
+},
+"https://fs.uplink.kz/muzhskoe_kino/mono.m3u8?token=onlinetv": {
+"fails": 1,
+"ok": false
+},
+"https://fs.uplink.kz/kinokomedia/mono.m3u8?token=onlinetv": {
+"fails": 1,
+"ok": false
+},
+"https://fs.uplink.kz/moya_planeta/mono.m3u8?token=onlinetv": {
+"fails": 1,
+"ok": false
+},
+"https://fs.uplink.kz/mult/mono.m3u8?token=onlinetv": {
+"fails": 1,
+"ok": false
+},
+"https://fs.uplink.kz/moskva24/mono.m3u8?token=onlinetv": {
+"fails": 1,
+"ok": false
+},
+"https://fs.uplink.kz/telekanal_khl/mono.m3u8?token=onlinetv": {
+"fails": 1,
+"ok": false
+},
+"https://fs.uplink.kz/domashnie_zhivotnie/mono.m3u8?token=onlinetv": {
+"fails": 1,
+"ok": false
+},
+"https://fs.uplink.kz/muz_tv/mono.m3u8?token=onlinetv": {
+"fails": 1,
+"ok": false
+},
+"https://stream.smotrim.ru/hls/moscow_24/playlist.m3u8?entity=channel&id=76&sign=e8e1bc15ce94ee7718ef8948500e5d21": {
+"fails": 0,
+"ok": true
+},
+"https://live.smotrim.ru/vgtrk/0/russia24-hd/1080p.m3u8": {
+"fails": 1,
+"ok": false
+},
+"https://stream.smotrim.ru/hls/givc8/playlist.m3u8?entity=channel&id=798&sign=37881ef2e289f062ceff0dca6c24dc58": {
+"fails": 0,
+"ok": true
+},
+"https://stream.smotrim.ru/hls2/russia_hd/playlist_6.m3u8": {
+"fails": 0,
+"ok": true
+},
+"https://stream.smotrim.ru/hls2/russia1_plus8/playlist_5.m3u8": {
+"fails": 0,
+"ok": true
+},
+"https://stream.russian-tv.com/stream?channel=karusel": {
+"fails": 0,
+"ok": true
+},
+"https://live.smotrim.ru/vgtrk/0/russia1-hd/index.m3u8": {
+"fails": 1,
+"ok": false
+},
+"https://vgtrkregion-reg.cdnvideo.ru/vgtrk/0/russia24-hd/720p.m3u8": {
+"fails": 1,
+"ok": false
+},
+"https://vgtrkregion-reg.cdnvideo.ru/vgtrk/0/russia24-hd/1080p.m3u8": {
+"fails": 1,
+"ok": false
+},
+"https://stream.smotrim.ru/hls2/russia1_plus7/playlist_5.m3u8": {
+"fails": 0,
+"ok": true
+},
+"https://live.smotrim.ru/vgtrk/0/russia24-hd/index.m3u8": {
+"fails": 1,
+"ok": false
+},
+"https://stream.smotrim.ru/hls2/givc11_hd/playlist_4.m3u8": {
+"fails": 0,
+"ok": true
+},
+"https://stream.smotrim.ru/hls2/russia24_int/playlist_3.m3u8": {
+"fails": 0,
+"ok": true
+},
+"https://live.smotrim.ru/vgtrk/0/kultura-hd/index.m3u8": {
+"fails": 1,
+"ok": false
+},
+"https://stream.smotrim.ru/hls2/russia24nl_smotrim/playlist_5.m3u8": {
+"fails": 0,
+"ok": true
+},
+"https://stream.smotrim.ru/hls2/russia1_plus9/playlist_5.m3u8": {
+"fails": 0,
+"ok": true
+},
+"https://stream.smotrim.ru/hls2/russia24_hd/playlist_5.m3u8": {
+"fails": 0,
+"ok": true
+},
+"https://stream.smotrim.ru/hls2/russia_k_dubl2/playlist_5.m3u8": {
+"fails": 0,
+"ok": true
+},
+"https://stream.smotrim.ru/hls2/russia_k/playlist_5.m3u8": {
+"fails": 0,
+"ok": true
+},
+"https://streaming.thestream.cyou/live/210-req_offset_28000000-req_window_0-1k_v5.m3u8": {
+"fails": 0,
+"ok": true
+},
+"https://stream.smotrim.ru/hls2/russia_k_dubl3/playlist_5.m3u8": {
+"fails": 0,
+"ok": true
+},
+"https://spas.mediacdn.ru/cdn/spas/playlist.m3u8": {
+"fails": 1,
+"ok": false
+},
+"https://stream.smotrim.ru/hls2/russia_k_dubl1/playlist_5.m3u8": {
+"fails": 0,
+"ok": true
+},
+"https://bl.rutube.ru/livestream/310744c10a5809da38aa445c952976da/index.m3u8?e=2066519758&s=dmUf6BUQzDBTwtQOseAfog&scheme=https": {
+"fails": 1,
+"ok": false
+},
+"https://vod.tuva.ru/friday/index.m3u8": {
+"fails": 0,
+"ok": true
+},
+"https://vod.tuva.ru/kinotv/index.m3u8": {
+"fails": 0,
+"ok": true
+},
+"https://fs.uplink.kz/telecafe/mono.m3u8?token=onlinetv": {
+"fails": 1,
+"ok": false
+},
+"https://fs.uplink.kz/shanson/mono.m3u8?token=onlinetv": {
+"fails": 1,
+"ok": false
+},
+"https://fs.uplink.kz/sts/mono.m3u8?token=onlinetv": {
+"fails": 1,
+"ok": false
+},
+"https://fs.uplink.kz/zvezda/mono.m3u8?token=onlinetv": {
+"fails": 1,
+"ok": false
+},
+"https://streaming.televizor-24-tochka.ru/live/19.m3u8": {
+"fails": 1,
+"ok": false
+},
+"https://fs.uplink.kz/tvc/mono.m3u8?token=onlinetv": {
+"fails": 0,
+"ok": true
+},
+"https://tvc-hls.cdnvideo.ru/tvc-res/smil:vd9221.smil/playlist.m3u8": {
+"fails": 0,
+"ok": true
+},
+"https://streaming.thestream.cyou/live/210-req_offset_28000000-req_window_0_v5.m3u8": {
+"fails": 0,
+"ok": true
+},
+"https://tvcdn01.oktv.kz/tv/mir/index.m3u8": {
+"fails": 0,
+"ok": true
+},
+"https://stream.smotrim.ru/hls2/karusel/playlist_3.m3u8": {
+"fails": 0,
+"ok": true
+},
+"https://tvspas.mediacdn.ru/cdn/spas/playlist.m3u8": {
+"fails": 0,
+"ok": true
+},
+"https://uiptv.do.am/1ufc/000000006/playlist.m3u8": {
+"fails": 1,
+"ok": false
+},
+"https://vod.tuva.ru/rusroman/index.m3u8": {
+"fails": 0,
+"ok": true
+},
+"https://tvchannelstream1.tvzvezda.ru/cdn/tvzvezda/playlist.m3u8": {
+"fails": 0,
+"ok": true
+},
+"https://streaming.televizor-24-tochka.ru/live/12.m3u8": {
+"fails": 1,
+"ok": false
+},
+"https://streaming.televizor-24-tochka.ru/live/14.m3u8": {
+"fails": 1,
+"ok": false
+},
+"https://streaming.televizor-24-tochka.ru/live/18.m3u8": {
+"fails": 1,
+"ok": false
+},
+"https://vod.tuva.ru/nauka2/index.m3u8": {
+"fails": 0,
+"ok": true
+},
+"https://streaming.televizor-24-tochka.ru/live/8.m3u8": {
+"fails": 1,
+"ok": false
+},
+"https://streaming.televizor-24-tochka.ru/live/6.m3u8": {
+"fails": 1,
+"ok": false
+},
+"https://stitch.teletarget.ru/vintera/tvcsd/index.m3u8": {
+"fails": 0,
+"ok": true
+},
+"https://streaming.thestream.cyou/live/38-req_offset_28000000-req_window_0k_v5.m3u8": {
+"fails": 0,
+"ok": true
+},
+"https://cdn4.skygo.mn/live/disk1/Che/HLSv3-FTA/Che.m3u8": {
+"fails": 1,
+"ok": false
+},
+"https://streaming102.interskytech.com/live/232.m3u8": {
+"fails": 1,
+"ok": false
+},
+"https://streaming102.interskytech.com/live/618.m3u8": {
+"fails": 1,
+"ok": false
+}
+}
